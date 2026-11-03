@@ -4,7 +4,8 @@ window.SONGS=[
   {title: "Lord You Are Good", writers: "Israel Houghton and New Breed", key: "E", file: "lord-you-are-good.html"},
   {title: "I Believe", writers: "Jonathan Nelson", key: "C", file: "i-believe.html"},
   {title: "Firm Foundation", writers: "Cody Carnes", key: "Db", file: "firm-foundation.html"},
-  {title: "Gratitude", writers: "Brandon Lake", key: "B", file: "gratitude.html"}
+  {title: "Gratitude", writers: "Brandon Lake", key: "B", file: "gratitude.html"},
+  {title: "Yahweh", writers: "Mali Music", key: "Bb", file: "yahweh.html"}
 ];
 
 // LINKS: outside websites, shown in their own group below the songs.
