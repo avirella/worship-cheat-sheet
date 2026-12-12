@@ -64,6 +64,7 @@ function strums(){
   }).join("");
 }
 function paint(){
+  if(window.Voices)Voices.set(key);
   rows(PROGS,"progs");rows(HYMNS,"hym");scale();capo();
   var n=nm(key);
   [].forEach.call(document.querySelectorAll("[data-key]"),function(e){e.textContent=n});

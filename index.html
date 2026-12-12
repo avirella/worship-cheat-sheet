@@ -10,31 +10,14 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="hero">
-  <div class="wrap hero-in">
-    <div>
-      <h1>Worship guitar<span>chord cheat sheet</span></h1>
-      <p>Progressions, capo shortcuts, and playing tips for church guitarists. Pick a key below and every chord on the page updates.</p>
-    </div>
-  </div>
-  <div class="verse">Genesis 2:7</div>
-</header>
+<div data-shell="hero"></div>
 
 <div class="keybar" role="group" aria-label="Choose a key">
   <div class="wrap"><b>Key</b><div class="keys" id="keys"></div></div>
 </div>
 
 <div class="wrap layout">
-<aside class="side"><nav id="menu" aria-label="Pages">
-<a href="#progressions" data-page="progressions">Progressions</a>
-<a href="#hymns" data-page="hymns">Hymn staples</a>
-<a href="#scale" data-page="scale">Chords in this key</a>
-<a href="#capo" data-page="capo">Capo shortcuts</a>
-<a href="#upgrades" data-page="upgrades">Chord upgrades</a>
-<a href="#strum" data-page="strum">Strumming</a>
-<a href="#team" data-page="team">Playing with a team</a>
-<a href="resources/index.html">Resources</a>
-</nav></aside>
+<div data-shell="menu"></div>
 <main>
 
 <section class="page" id="progressions">
@@ -82,6 +65,8 @@
   <div id="strums"></div>
 </section>
 
+<section class="page" id="voices"><div id="vx"></div></section>
+
 <section class="page" id="team">
   <h2>Playing with a worship team</h2>
   <p class="lead">Song shape and team habits matter as much as the chords.</p>
@@ -107,8 +92,10 @@
 
 </main>
 </div>
-<footer class="wrap"><p>Soli Deo gloria.</p></footer>
+<div data-shell="footer"></div>
 
+<script src="assets/shell.js"></script>
+<script src="assets/voices.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

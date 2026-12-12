@@ -1,7 +1,7 @@
 /* Shared page shell (header, menu, footer) for the resource pages.
    Change the layout here once and every song page updates. */
 window.Shell=(function(){
-var PAGES=[["progressions", "Progressions"], ["hymns", "Hymn staples"], ["scale", "Chords in this key"], ["capo", "Capo shortcuts"], ["upgrades", "Chord upgrades"], ["strum", "Strumming"], ["team", "Playing with a team"]];
+var PAGES=[["progressions", "Progressions"], ["hymns", "Hymn staples"], ["scale", "Chords in this key"], ["capo", "Capo shortcuts"], ["upgrades", "Chord upgrades"], ["strum", "Strumming"], ["voices", "Voices and harmonies"], ["team", "Playing with a team"]];
 var HERO="<header class=\"hero\">\n  <div class=\"wrap hero-in\">\n    <div>\n      <h1>Worship guitar<span>chord cheat sheet</span></h1>\n      <p>Progressions, capo shortcuts, and playing tips for church guitarists. Pick a key below and every chord on the page updates.</p>\n    </div>\n  </div>\n  <div class=\"verse\">Genesis 2:7</div>\n</header>";
 var KEYBAR='<div class="keybar" role="group" aria-label="Choose a key"><div class="wrap"><b>Key</b><div class="keys" id="keys"></div></div></div>';
 function menu(base,current,root){
